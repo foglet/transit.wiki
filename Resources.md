@@ -5,6 +5,6 @@
 * [Gimme OSM](http://ustroetz.github.io/gimmeOSM/) (query node/way/relation by OSM ID)
 * [Mapstarter](http://mapstarter.com) (geoJSON editor and SVG viewer)
 * [Ogre: ogr2ogr](https://ogre.adc4gis.com/) (a useful converter)
-* [Mapbox](https://www.mapbox.com/)
-* [Mapbox GL JS](https://www.mapbox.com/mapbox-gl-js/) (Web GL-based mapping)
+* [Mapbox Studio](https://www.mapbox.com/mapbox-studio/) (map-design platform)
+* [Mapbox GL JS](https://www.mapbox.com/mapbox-gl-js/) (web GL-based mapping)
 * [Editor](http://mapbox.com/editor/) (geojson.io sibling)
