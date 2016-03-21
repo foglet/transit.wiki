@@ -9,4 +9,4 @@
 ***
 * [Mapbox](https://www.mapbox.com/) (open-source map software)
 * [Mapbox GL JS](https://www.mapbox.com/mapbox-gl-js/api/) (reference)
-* [Mapbox Editor](http://mapbox.com/editor/) (create fast data maps and geoJSON files, sibling to geojson.io)
+* [Mapbox Editor](http://mapbox.com/editor/) (create fast data maps and geoJSON files, geojson.io sibling)
