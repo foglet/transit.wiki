@@ -7,4 +7,4 @@
 * [Ogre: ogr2ogr](https://ogre.adc4gis.com/) (a useful converter)
 * [Mapbox Studio](https://www.mapbox.com/studio/) (map-design platform)
 * [Mapbox GL JS](https://www.mapbox.com/mapbox-gl-js/) (web GL-based mapping)
-* [Editor](http://mapbox.com/editor/) (geojson.io sibling)
+* [Mapbox Editor](http://mapbox.com/editor/) (geojson.io sibling, create/export geoJSON)
